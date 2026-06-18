@@ -1,0 +1,120 @@
+.room-ai-designer {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+	margin: 1.5rem 0;
+	max-width: 760px;
+	padding: 1.5rem;
+}
+
+.room-ai-designer__header {
+	margin-bottom: 1.25rem;
+}
+
+.room-ai-designer__title {
+	margin: 0 0 0.35rem;
+}
+
+.room-ai-designer__description {
+	color: #50575e;
+	margin: 0;
+}
+
+.room-ai-designer__form {
+	display: grid;
+	gap: 1rem;
+}
+
+.room-ai-designer__field {
+	display: grid;
+	font-weight: 600;
+	gap: 0.35rem;
+}
+
+.room-ai-designer__field input,
+.room-ai-designer__field textarea {
+	border: 1px solid #8c8f94;
+	border-radius: 8px;
+	font: inherit;
+	padding: 0.75rem;
+	width: 100%;
+}
+
+.room-ai-designer__field input[type="file"] {
+	background: #f6f7f7;
+	padding: 0.65rem;
+}
+
+.room-ai-designer__field small {
+	color: #646970;
+	font-weight: 400;
+}
+
+.room-ai-designer__button {
+	align-items: center;
+	background: #1d2327;
+	border: 0;
+	border-radius: 999px;
+	color: #fff;
+	cursor: pointer;
+	display: inline-flex;
+	font: inherit;
+	font-weight: 700;
+	justify-content: center;
+	justify-self: start;
+	min-height: 44px;
+	padding: 0.75rem 1.35rem;
+	transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.room-ai-designer__button:hover,
+.room-ai-designer__button:focus {
+	opacity: 0.88;
+	transform: translateY(-1px);
+}
+
+.room-ai-designer__button:disabled {
+	cursor: wait;
+	opacity: 0.65;
+	transform: none;
+}
+
+.room-ai-designer__status {
+	border-radius: 8px;
+	margin-top: 1rem;
+	padding: 0.85rem 1rem;
+}
+
+.room-ai-designer__status--loading {
+	background: #f0f6fc;
+	color: #0a4b78;
+}
+
+.room-ai-designer__status--error {
+	background: #fcf0f1;
+	color: #8a2424;
+}
+
+.room-ai-designer__result {
+	margin-top: 1.5rem;
+}
+
+.room-ai-designer__result h3 {
+	margin-bottom: 0.75rem;
+}
+
+.room-ai-designer__result img {
+	border-radius: 10px;
+	display: block;
+	height: auto;
+	max-width: 100%;
+}
+
+.room-ai-designer__revised-prompt {
+	background: #f6f7f7;
+	border-radius: 8px;
+	color: #50575e;
+	margin: 1rem 0 0;
+	padding: 0.85rem 1rem;
+}
